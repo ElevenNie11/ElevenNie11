@@ -6,7 +6,7 @@ Computer Science · Digital Media Technology Major
 
 >*Always learning, always building.*
 
-Contact with Me!
+⭐Contact Me👇
 
 - ElevenNie11@gmail.com
 - nieshiyi20060927@qq.com
