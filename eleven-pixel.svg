@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="230" viewBox="0 0 800 230" role="img" aria-labelledby="title desc">
+  <title id="title">Eleven's pixel studio</title>
+  <desc id="desc">A pixel art computer under a starry blue sky, with Eleven's name.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#263b63" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="230" rx="12" fill="#101a32"/>
+  <rect x="1" y="1" width="798" height="228" rx="12" fill="url(#grid)" opacity=".6"/>
+  <path d="M0 192H800V218Q800 230 788 230H12Q0 230 0 218Z" fill="#152440"/>
+  <path d="M0 192H800" stroke="#36557b" stroke-width="2"/>
+  <g fill="#8dcaff">
+    <path d="M54 31h4v4h4v4h-4v4h-4v-4h-4v-4h4z">
+      <animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M335 28h3v3h3v3h-3v3h-3v-3h-3v-3h3z">
+      <animate attributeName="opacity" values=".4;1;.4" dur="2.4s" repeatCount="indefinite"/>
+    </path>
+    <rect x="734" y="29" width="4" height="4"/>
+    <rect x="697" y="19" width="3" height="3"/>
+    <rect x="410" y="41" width="3" height="3"/>
+  </g>
+  <g font-family="monospace">
+    <text x="49" y="70" fill="#91b3e4" font-size="13" letter-spacing="2">PIXEL DEV STUDIO</text>
+    <text x="46" y="124" fill="#e1edff" font-size="51" font-weight="bold">Hi, I'm Eleven</text>
+    <rect x="478" y="91" width="10" height="35" fill="#78baff">
+      <animate attributeName="opacity" values="1;1;0;0;1" dur="1.4s" repeatCount="indefinite"/>
+    </rect>
+    <text x="50" y="157" fill="#9bc7ff" font-size="17">Full Stack / AI Agent</text>
+    <text x="50" y="215" fill="#829cc3" font-size="12" letter-spacing="2">CHENGDU  •  BUILDING IN PROGRESS</text>
+  </g>
+  <g shape-rendering="crispEdges">
+    <path d="M557 53h155v7h7v105h-7v7H557v-7h-7V60h7z" fill="#30496c"/>
+    <path d="M557 53h155v7h7v96h-7v7H557v-7h-7V60h7z" fill="#83add8"/>
+    <path d="M564 65h141v82H564z" fill="#213857"/>
+    <path d="M570 71h129v69H570z" fill="#13263f"/>
+    <path d="M580 85h9v4h-5v4h5v4h-9v-4h-4v-4h4z" fill="#72e0be"/>
+    <path d="M596 94h28v4h-28zM580 106h54v4h-54zM580 118h35v4h-35z" fill="#65b9d8"/>
+    <path d="M641 111h7v12h-7z" fill="#b9f8dc">
+      <animate attributeName="opacity" values="1;1;0;0;1" dur="1.4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M625 163h20v17h-20zM608 180h54v6h-54z" fill="#83add8"/>
+    <path d="M568 186h130v5H568z" fill="#4c7097"/>
+    <path d="M578 182h111v4H578z" fill="#9abce1"/>
+    <rect x="701" y="152" width="5" height="4" fill="#70e0b9"/>
+  </g>
+</svg>
