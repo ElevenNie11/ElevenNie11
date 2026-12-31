@@ -1,12 +1,15 @@
 ![Eleven 的像素工作室](./assets/eleven-pixel.svg)
 
-**Full Stack · AI Agent** · 📍 Chengdu, Sichuan
+**Full Stack · AI Agent** |📍 Chengdu, Sichuan
 
 Computer Science · Digital Media Technology Major
 
-*Always learning, always building.*
+>*Always learning, always building.*
 
-[Email](mailto:ElevenNie11@gmail.com) · [QQ Email](mailto:nieshiyi20060927@qq.com)
+Contact with Me!
+
+- ElevenNie11@gmail.com
+- nieshiyi20060927@qq.com
 
 ## 🛠️ My Tech Stack
 
