@@ -22,7 +22,6 @@
     <rect x="410" y="41" width="3" height="3"/>
   </g>
   <g font-family="monospace">
-    <text x="49" y="70" fill="#91b3e4" font-size="13" letter-spacing="2">PIXEL DEV STUDIO</text>
     <text x="46" y="124" fill="#e1edff" font-size="51" font-weight="bold">Hi, I'm Eleven</text>
     <rect x="478" y="91" width="10" height="35" fill="#78baff">
       <animate attributeName="opacity" values="1;1;0;0;1" dur="1.4s" repeatCount="indefinite"/>
